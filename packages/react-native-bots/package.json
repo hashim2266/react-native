@@ -19,10 +19,10 @@
     "danger": "^11.2.1",
     "eslint": "^8.19.0",
     "lodash.includes": "^4.3.0",
-    "minimatch": "^3.0.4"
+    "minimatch": "^10.2.5"
   },
   "dependencies": {
     "@octokit/rest": "^18.12.0",
-    "firebase": "^9.6.5"
+    "firebase": "^12.14.0"
   }
 }
