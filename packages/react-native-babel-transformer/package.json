@@ -15,7 +15,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@babel/core": "^7.20.0",
+    "@babel/core": "^7.29.6",
     "@react-native/babel-preset": "0.73.19",
     "hermes-parser": "0.15.0",
     "nullthrows": "^1.1.1"
