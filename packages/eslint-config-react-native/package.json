@@ -20,7 +20,7 @@
   },
   "main": "index.js",
   "dependencies": {
-    "@babel/core": "^7.20.0",
+    "@babel/core": "^7.29.6",
     "@babel/eslint-parser": "^7.20.0",
     "@react-native/eslint-plugin": "0.73.1",
     "@typescript-eslint/eslint-plugin": "^5.57.1",

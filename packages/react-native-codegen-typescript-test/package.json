@@ -22,7 +22,7 @@
     "@react-native/codegen": "0.73.2"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-proposal-class-properties": "^7.18.0",
     "@babel/plugin-proposal-nullish-coalescing-operator": "^7.18.0",
     "@babel/plugin-proposal-object-rest-spread": "^7.20.0",
